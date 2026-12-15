@@ -1,8 +1,5 @@
 # Two Moons over Paper Harbor
 
-[![make.fun](https://make.fun/badge/best-spot-the-difference-game-20261215-0400.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261215-0400)
-[![rank](https://make.fun/badge/best-spot-the-difference-game-20261215-0400/7SteveJohn/paper-harbor-two-moons/rank.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261215-0400)
-[![reward](https://make.fun/badge/best-spot-the-difference-game-20261215-0400/7SteveJohn/paper-harbor-two-moons/reward.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261215-0400)
 
 **Two Moons over Paper Harbor** is a spot-the-difference game across three
 hand-drawn paper-cut scenes: a dusk harbor with a lighthouse and clock tower,
